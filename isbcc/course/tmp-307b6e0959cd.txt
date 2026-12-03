@@ -21,6 +21,10 @@
 .page-id-13987 .entry-wrap{padding:0!important;border:0;box-shadow:none;background:none}
 .page-id-13987 .x-container.offset{margin-top:0!important;margin-bottom:0!important}
 html:has(.isb-course){overflow-x:hidden}
+/* Lift the site's WhatsApp bubble above the bottom Register bar while the bar is showing */
+html.isbc-bar-on .wa__btn_popup{bottom:96px!important;transition:bottom .3s}
+html.isbc-bar-on .wa__popup_chat_box{bottom:168px!important}
+.wa__btn_popup{transition:bottom .3s}
 
 /*
  * ISBCC Course Pages
